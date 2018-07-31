@@ -2,6 +2,11 @@ Welcome to the es-sensor wiki!
 
 # Releases
 
+* es_sensor 1.1.6-1  (July 2018)
+
+  - Fixed bug #1 
+  - Decoupled Component and Communication classes
+
 * es_sensor 1.1.5-3  (May 2018)
 
   - New C++ implementation
