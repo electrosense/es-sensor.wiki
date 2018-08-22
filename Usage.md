@@ -7,10 +7,10 @@ The sensing software software is located in /home/pi/es-sensor/es_sensor
 This is an example for retrieving PSD data.
 
 ```sh
-timeout 10s /home/pi/es-sensor/es_sensor 806000000 806000000 -z PSD -s 2400000 -g 40 -u /tmp/iq.raw
+timeout 10s /home/pi/es-sensor/es_sensor 24000000 1766000000 -z PSD -s 2400000 -g 40 -u /tmp/psd.csv
 ```
 
-
+This mode generates roughly 2MBytes of data in the sdcard per second. 
 
 ## IQ Pipeline
 
@@ -30,3 +30,5 @@ This is an example for retrieving IQ data. **IMPORTANT!** retrieve _15 seconds_ 
 * **-g**: Gain
 * **-r**: scanning time. After that time the process ends properly.
 * **-u**: filename where the IQ data is saved. Every sample is 32bit float size.
+
+This mode generates roughly 7MBytes of data in the sdcard per second. 
