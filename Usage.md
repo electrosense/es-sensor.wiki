@@ -9,6 +9,16 @@ This is an example for retrieving PSD data.
 ```sh
 timeout 10s /home/pi/es-sensor/es_sensor 24000000 1766000000 -z PSD -s 2400000 -g 40 -u /tmp/psd.csv
 ```
+* In this mode we use 'timeout' tool to limit the scanning time of the process.
+* The first two parameters are the init_frequency and end_frequency.
+* **-z**: "PSD" pipeline enable
+* **-s**: sampling rate
+* **-g**: Gain
+* **-u**: filename where the PSD data is saved. The CSV format is as following:
+```
+seconds.microseconds, center_freq, [power values]
+```
+
 
 This mode generates roughly 2MBytes of data in the sdcard per second. 
 
