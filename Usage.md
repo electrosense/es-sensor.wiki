@@ -1,5 +1,18 @@
 
+# Introduction
 
+Please find the image in the following link:
+1. unzip the image
+2. copy the image into the SDcard
+```sh
+sudo dd if=image of=/dev/mmcblk0 bs=4M
+```
+Credentials and static IP address already set:
+* user: pi
+* password: raspberry
+* IP: 192.168.28.99
+
+# Sensing Software
 The sensing software software is located in /home/pi/es-sensor/es_sensor
 
 ## PSD Pipeline
