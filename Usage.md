@@ -24,7 +24,9 @@ Credentials and static IP address already set:
 # Sensing Software
 The sensing software software is located in /home/pi/es-sensor/es_sensor
 
-**IMPORTANT** RPi/Raspbian initially needs internet connection or signal clock in order to set the internal time. In otherwise, all the traces will be saved with a wrong timestamp.
+**IMPORTANT2: ** Use a power supply that provides minimum 2.0 amps. RPi could behave undesirably with less than that every time that the RTL-SDR is in operation.
+
+**IMPORTANT2: ** RPi/Raspbian initially needs internet connection or signal clock in order to set the internal time. In otherwise, all the traces will be saved with a wrong timestamp.
 
 ## PSD Pipeline
 
