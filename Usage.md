@@ -60,3 +60,39 @@ This is an example for retrieving IQ data. **IMPORTANT!** retrieve _15 seconds_ 
 This mode generates roughly 7MBytes of data in the sdcard per second. 
 
 You can find a script example in **/home/pi/scripts/IQ.sh** that automatizes everything and save data in a file with a name depending on the date,time,frequency, etc (example: 23-08-18_06-42-42_806000000_806000000_1920000.csv).
+
+## Scripts
+
+### IQ.sh
+
+```sh
+#!/bin/bash
+
+TIME_SCANNING=3	# seconds, maximum 15!!!
+INIT_FREQ=806000000	# Hz
+END_FREQ=806000000	# Hz
+SAMPLING_RATE=1920000	
+GAIN=40
+
+PATH_DATA="/tmp/"
+FILENAME=${PATH_DATA}`date +%d-%m-%y_%H-%M-%S`_${INIT_FREQ}_${END_FREQ}_${SAMPLING_RATE}.raw
+
+/home/pi/es-sensor/es_sensor ${INIT_FREQ} ${END_FREQ} -z IQ -s ${SAMPLING_RATE} -g ${GAIN} -r ${TIME_SCANNING} -u ${FILENAME}
+```
+
+### PSD.sh
+
+```sh
+#!/bin/bash
+
+TIME_SCANNING=10	# seconds
+INIT_FREQ=24000000	# Hz
+END_FREQ=1766000000	# Hz
+SAMPLING_RATE=2400000	
+GAIN=40
+
+PATH_DATA="/tmp/"
+FILENAME=${PATH_DATA}`date +%d-%m-%y_%H-%M-%S`_${INIT_FREQ}_${END_FREQ}_${SAMPLING_RATE}.csv
+
+timeout ${TIME_SCANNING}s /home/pi/es-sensor/es_sensor ${INIT_FREQ} ${END_FREQ} -z PSD -s ${SAMPLING_RATE} -g ${GAIN} -u ${FILENAME}
+```
