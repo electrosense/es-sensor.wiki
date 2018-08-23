@@ -32,8 +32,9 @@ timeout 10s /home/pi/es-sensor/es_sensor 24000000 1766000000 -z PSD -s 2400000 -
 seconds.microseconds, center_freq, [power values]
 ```
 
-
 This mode generates roughly 2MBytes of data in the sdcard per second. 
+
+You can find a script example in **/home/pi/scripts/PSD.sh** that automatizes everything and save data in a file with a name depending on the date,time,frequency, etc (example: 23-08-18_06-42-42_24000000_1766000000_2400000.csv).
 
 ## IQ Pipeline
 
@@ -55,3 +56,5 @@ This is an example for retrieving IQ data. **IMPORTANT!** retrieve _15 seconds_ 
 * **-u**: filename where the IQ data is saved. Every sample is 32bit float size.
 
 This mode generates roughly 7MBytes of data in the sdcard per second. 
+
+You can find a script example in **/home/pi/scripts/IQ.sh** that automatizes everything and save data in a file with a name depending on the date,time,frequency, etc (example: 23-08-18_06-42-42_806000000_806000000_1920000.csv).
