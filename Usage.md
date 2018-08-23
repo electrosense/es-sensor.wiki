@@ -20,6 +20,7 @@ Credentials and static IP address already set:
 * user: pi
 * password: raspberry
 * IP: 192.168.28.99
+* ssh server enabled
 
 # Sensing Software
 The sensing software software is located in /home/pi/es-sensor/es_sensor
