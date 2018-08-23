@@ -3,7 +3,7 @@
 
 Please find the image in the following link: 
 
-https://box.networks.imdea.org/index.php/s/qPtfH8CHcF8uJ1Z (password: electrosense)
+https://box.networks.imdea.org/index.php/s/qPtfH8CHcF8uJ1Z
 
 1. Decompress the image:
 
