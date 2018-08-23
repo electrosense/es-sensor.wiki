@@ -15,6 +15,8 @@ Credentials and static IP address already set:
 # Sensing Software
 The sensing software software is located in /home/pi/es-sensor/es_sensor
 
+**IMPORTANT** Rpi initially needs internet connection or signal clock in order to set the internal time. In otherwise, all the traces will be saved with a wrong timestamp.
+
 ## PSD Pipeline
 
 This is an example for retrieving PSD data.
