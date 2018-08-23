@@ -70,6 +70,8 @@ You can find a script example in **/home/pi/scripts/IQ.sh** that automatizes eve
 
 ## Scripts
 
+The following scripts are already included in the image. I also put it here for documentation purposes. 
+
 ### IQ.sh
 
 ```sh
