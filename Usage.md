@@ -1,12 +1,19 @@
 
 # Introduction
 
-Please find the image in the following link:
-1. unzip the image
-2. copy the image into the SDcard
+Please find the image in the following link: https://box.networks.imdea.org/index.php/s/qPtfH8CHcF8uJ1Z (password: electrosense)
+
+1. Decompress the image:
+
 ```sh
-sudo dd if=image of=/dev/mmcblk0 bs=4M
+$ bzip2 -d /tmp/electrosense_balloon_1.1.7-dev1.img.bz2
 ```
+2. Copy the image into the SDcard
+
+```sh
+sudo dd if=electrosense_balloon_1.1.7-dev1.img of=/dev/mmcblk0 bs=4M status=progress
+```
+
 Credentials and static IP address already set:
 * user: pi
 * password: raspberry
