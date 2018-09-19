@@ -3,7 +3,7 @@ Welcome to the es-sensor wiki!
 
 # Releases
 
-es_sensor 1.2.0-1  (September 2018)
+* es_sensor 1.2.0-1  (September 2018)
 
   - Added IQ pipeline [#2](../issues/2)
   - Added time synchronization for sampling in the IQ mode [#3](../issues/3)
