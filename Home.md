@@ -7,6 +7,7 @@ Welcome to the es-sensor wiki!
 
   - Added IQ pipeline [#2](../issues/2)
   - Added time synchronization for sampling in the IQ mode [#3](../issues/3)
+  - PSD and IQ pipeline can storage data locally to a file.
 
 * es_sensor 1.1.6-1  (July 2018)
 
