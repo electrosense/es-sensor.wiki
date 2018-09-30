@@ -8,12 +8,12 @@ https://box.networks.imdea.org/index.php/s/qPtfH8CHcF8uJ1Z
 1. Decompress the image:
 
 ```sh
-$ bzip2 -d /tmp/electrosense_balloon_1.1.7-dev1.img.bz2
+$ bzip2 -d /tmp/electrosense_balloon_1.2.0-1.img.bz2
 ```
 2. Copy the image into the SDcard
 
 ```sh
-sudo dd if=electrosense_balloon_1.1.7-dev1.img of=/dev/mmcblk0 bs=4M status=progress
+sudo dd if=electrosense_balloon_1.2.0-1.img of=/dev/mmcblk0 bs=4M status=progress
 ```
 
 Credentials and static IP address already set:
@@ -56,17 +56,17 @@ This is an example for retrieving IQ data. **IMPORTANT!** retrieve _15 seconds_ 
 
 ```sh
 # LTE
-/home/pi/es-sensor/es_sensor 806000000 806000000 -z IQ -s 1920000 -g 40 -r 10 -u /tmp/lte.raw
+/home/pi/es-sensor/es_sensor 806000000 806000000 -z IQ -s 1920000 -g 40 -t 10 -u /tmp/lte.raw
 
 # Mode S downlink
-/home/pi/es-sensor/es_sensor 1090000000 1090000000 -z IQ -s 2400000 -g 49 -r 10 -u /tmp/modes.raw
+/home/pi/es-sensor/es_sensor 1090000000 1090000000 -z IQ -s 2400000 -g 49 -t 10 -u /tmp/modes.raw
 ```
 
 * The first two parameters are the init_frequency and end_frequency. In the IQ mode only one channel is scanned per execution. Run the process as many times as channels you want to scan.
 * **-z**: "IQ" pipeline enable
 * **-s**: sampling rate
 * **-g**: Gain
-* **-r**: scanning time. After that time the process ends properly.
+* **-t**: scanning time. After that time the process ends properly.
 * **-u**: filename where the IQ data is saved. Every sample is 32bit float size.
 
 This mode generates roughly 7MBytes of data in the sdcard per second. 
@@ -91,7 +91,7 @@ GAIN=40
 PATH_DATA="/tmp/"
 FILENAME=${PATH_DATA}`date +%d-%m-%y_%H-%M-%S`_${INIT_FREQ}_${END_FREQ}_${SAMPLING_RATE}.raw
 
-/home/pi/es-sensor/es_sensor ${INIT_FREQ} ${END_FREQ} -z IQ -s ${SAMPLING_RATE} -g ${GAIN} -r ${TIME_SCANNING} -u ${FILENAME}
+/home/pi/es-sensor/es_sensor ${INIT_FREQ} ${END_FREQ} -z IQ -s ${SAMPLING_RATE} -g ${GAIN} -t ${TIME_SCANNING} -u ${FILENAME}
 ```
 
 ### PSD.sh
