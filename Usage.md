@@ -1,7 +1,7 @@
 
 # Introduction
 
-Please find the image in the following link: 
+Find the image in the following link (latest version is 1.2.0): 
 
 https://box.networks.imdea.org/index.php/s/qPtfH8CHcF8uJ1Z
 
