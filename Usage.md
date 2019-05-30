@@ -1,19 +1,19 @@
 
 # Introduction
 
-Find the image in the following link (latest version is 1.2.0): 
+Find the image in the following link (latest version is 1.3.3-1): 
 
 https://box.networks.imdea.org/index.php/s/qPtfH8CHcF8uJ1Z
 
 1. Decompress the image:
 
 ```sh
-$ bzip2 -d /tmp/electrosense_balloon_1.2.0-1.img.bz2
+$ bzip2 -d /tmp/electrosense_balloon_1.3.3-1.img.bz2
 ```
 2. Copy the image into the SDcard
 
 ```sh
-sudo dd if=electrosense_balloon_1.2.0-1.img of=/dev/mmcblk0 bs=4M status=progress
+sudo dd if=electrosense_balloon_1.3.3-1.img of=/dev/mmcblk0 bs=4M status=progress
 ```
 
 Credentials and static IP address already set:
